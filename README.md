@@ -6,7 +6,7 @@ A small AI-powered tool I would actually use to turn messy notes into a summary,
 
 I built this for the Pro-AI mini project. It is not just a summariser — you can upload many notes at once, filter them, assign owners, set due dates, change priority, and delete tasks. If the AI misses an owner or date, you can fix it yourself.
 
-**Live demo:**[ ](https://manny-organiser-9fnkmb4ljjalkd2tdmglvg.streamlit.app/)[]
+**Live demo:**[https://manny-organiser-9fnkmb4ljjalkd2tdmglvg.streamlit.app/]
 **GitHub repo:** [https://github.com/mannympwanga/Manny-Organise]
 
 ## How to run it
