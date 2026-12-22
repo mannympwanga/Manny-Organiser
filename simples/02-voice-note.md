@@ -1,0 +1,1 @@
+um so yeah voice note to myself, uh I need to remember to email Dr Govender about the mini project, I think by Friday, and also um call mom, and buy data, oh and I promised Sipho I'll review his CV tomorrow, that's important
