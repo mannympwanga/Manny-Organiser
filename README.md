@@ -1,11 +1,13 @@
 # AI Organiser
 
+
+
 A small AI-powered tool I would actually use to turn messy notes into a summary, a prioritised action list, and a plan for today.
 
 I built this for the Pro-AI mini project. It is not just a summariser — you can upload many notes at once, filter them, assign owners, set due dates, change priority, and delete tasks. If the AI misses an owner or date, you can fix it yourself.
 
-**Live demo:** [paste your Streamlit Cloud link here]
-**GitHub repo:** [paste your GitHub link here]
+**Live demo:**[ ](https://manny-organiser-9fnkmb4ljjalkd2tdmglvg.streamlit.app/)[]
+**GitHub repo:** [https://github.com/mannympwanga/Manny-Organise]
 
 ## How to run it
 
